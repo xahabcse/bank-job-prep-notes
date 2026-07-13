@@ -1,0 +1,5 @@
+# Obsidian workspace/plugin config
+.obsidian/
+
+# Exam notices / personal documents
+*.pdf
